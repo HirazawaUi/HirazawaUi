@@ -1,5 +1,9 @@
 ## The turtle wins the race
 
+**正在寻找工作机会，工作地点不限，全国各地均可。** 欢迎联系或推荐！
+
+**I’m open to job opportunities anywhere in China.** Feel free to reach out or refer me for a role!
+
 <!--
 **HirazawaUi/HirazawaUi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
